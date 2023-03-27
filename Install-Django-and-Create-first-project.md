@@ -12,3 +12,12 @@
 
 >  print(django.get_version())
 
+or
+> python -m django --version
+6. Creating a project
+> django-admin startproject mysite
+
+7. The development server
+> python manage.py runserver [port]
+
+
